@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joseph Dominion | Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background: #f4f4f4;
+            color: #333;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        /* Cover photo */
+        .cover {
+            position: relative;
+            height: 250px;
+            background: url('https://picsum.photos/id/104/1100/300') center/cover no-repeat;
+            /* Replace the URL above with your own cover image path, e.g., file:///Users/.../cover.jpg */
+        }
+
+        /* Profile image (overlapping cover) */
+        .profile-img {
+            text-align: center;
+            margin-top: -80px;
+            margin-bottom: 20px;
+        }
+
+        .profile-img img {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #fff;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            background: #fff;
+        }
+
+        /* Header (below profile) */
+        header {
+            background: #fff;
+            color: #2c3e50;
+            text-align: center;
+            padding: 0 1rem 1rem;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 0.3rem;
+        }
+
+        header .chinese-name {
+            font-size: 1.1rem;
+            color: #e67e22;
+        }
+
+        header p {
+            font-size: 1rem;
+            color: #7f8c8d;
+        }
+
+        /* Navigation */
+        nav {
+            background: #2c3e50;
+            padding: 0.8rem;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #f1c40f;
+        }
+
+        /* Sections */
+        section {
+            padding: 1.5rem 2rem;
+            border-bottom: 1px solid #eee;
+        }
+
+        section:last-child {
+            border-bottom: none;
+        }
+
+        h2 {
+            color: #2c3e50;
+            border-left: 5px solid #f1c40f;
+            padding-left: 15px;
+            margin-bottom: 1rem;
+            font-size: 1.6rem;
+        }
+
+        ul {
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        .job-title {
+            font-weight: bold;
+            color: #e67e22;
+        }
+
+        .date {
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+
+        .contact-info {
+            background: #ecf0f1;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-top: 1rem;
+        }
+
+        .contact-info p {
+            margin: 0.5rem 0;
+        }
+
+        .contact-info a {
+            color: #2c3e50;
+            text-decoration: none;
+            border-bottom: 1px dotted #f1c40f;
+        }
+
+        .contact-info a:hover {
+            color: #f1c40f;
+        }
+
+        form {
+            margin-top: 1rem;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 0.5rem;
+            margin: 0.5rem 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-family: inherit;
+        }
+
+        input[type="submit"] {
+            background: #2c3e50;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+            width: auto;
+            padding: 0.6rem 1.5rem;
+            transition: background 0.3s;
+        }
+
+        input[type="submit"]:hover {
+            background: #f1c40f;
+            color: #2c3e50;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 1rem;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .cover {
+                height: 150px;
+            }
+            .profile-img img {
+                width: 120px;
+                height: 120px;
+                margin-top: -60px;
+            }
+            header h1 {
+                font-size: 1.6rem;
+            }
+            nav a {
+                margin: 0 8px;
+            }
+            section {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <!-- Cover photo placeholder -->
+    <div class="cover"></div>
+
+    <!-- Profile photo -->
+    <div class="profile-img">
+        <img src="file:///Users/dominionworshipz/Desktop/me1.jpg" alt="Joseph Dominion Chukwuemerie">
+        <!-- If the above path doesn't work, copy the image to the same folder as this HTML and change src to "me1.jpg" -->
+    </div>
+
+    <header>
+        <h1>Joseph Dominion Chukwuemerie <span class="chinese-name">(统治权)</span></h1>
+        <p>Full‑Stack Web Developer | Computer Science Student at Jiangsu Normal University</p>
+    </header>
+
+    <nav>
+        <a href="#resume">Resume</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- ========== RESUME SECTION ========== -->
+    <section id="resume">
+        <h2>Summary</h2>
+        <p>Motivated full‑stack developer from Nigeria, currently studying in China at Jiangsu Normal University. Passionate about building responsive, user‑friendly web applications and continuously learning modern technologies. Aiming to leverage technical skills and cross‑cultural experiences to deliver impactful solutions.</p>
+
+        <h2>Education</h2>
+        <ul>
+            <li><strong>Bachelor of Computer Science (in progress)</strong> – Jiangsu Normal University, China (2023 – present)</li>
+            <li><strong>High School Diploma</strong> – Nigeria (2017 – 2023)</li>
+        </ul>
+
+        <h2>Work Experience</h2>
+        <ul>
+            <li>
+                <span class="job-title">Web Developer</span> – Amazon <span class="date">(2024 – 2026)</span>
+                <ul>
+                    <li>Developed and maintained scalable web applications using React, Node.js, and AWS services.</li>
+                    <li>Collaborated with cross‑functional teams to optimize frontend performance and improve user experience.</li>
+                    <li>Implemented RESTful APIs and integrated third‑party services to enhance internal tools.</li>
+                    <li>Participated in code reviews and agile development cycles, delivering high‑quality software on schedule.</li>
+                </ul>
+            </li>
+            <li>
+                <span class="job-title">Freelance Full‑Stack Developer</span> <span class="date">(2024 – present)</span>
+                <ul>
+                    <li>Designed and deployed responsive websites for small businesses using HTML, CSS, JavaScript, and React.</li>
+                    <li>Built RESTful APIs with Node.js and Express, integrated MongoDB for data storage.</li>
+                    <li>Collaborated with clients to translate requirements into functional web solutions.</li>
+                </ul>
+            </li>
+            <li>
+                <span class="job-title">Web Development Intern</span> – Tech Startup <span class="date">(Summer 2025)</span>
+                <ul>
+                    <li>Assisted in developing a dashboard application using Next.js and Tailwind CSS.</li>
+                    <li>Performed code reviews and contributed to team meetings to improve project workflow.</li>
+                </ul>
+            </li>
+        </ul>
+
+        <h2>Skills</h2>
+        <ul>
+            <li>Frontend: HTML5, CSS3, JavaScript (ES6+), React, Next.js</li>
+            <li>Backend: Node.js, Express, Python, Django</li>
+            <li>Databases: MongoDB, PostgreSQL</li>
+            <li>Tools: Git, GitHub, VS Code, Postman, AWS (basic)</li>
+            <li>Languages: English (fluent), Chinese (basic), Igbo (native)</li>
+        </ul>
+
+        <h2>Awards & Certifications</h2>
+        <ul>
+            <li>freeCodeCamp – Responsive Web Design Certification (2024)</li>
+            <li>Meta Backend Developer Professional Certificate (Coursera, 2025)</li>
+            <li>First Place – University Hackathon 2025 (Web Accessibility Category)</li>
+        </ul>
+    </section>
+
+    <!-- ========== HOBBIES SECTION ========== -->
+    <section id="hobbies">
+        <h2>Hobbies & Interests</h2>
+        <ul>
+            <li><strong>Chess</strong> – Enjoy strategy games and participate in local tournaments.</li>
+            <li><strong>Reading</strong> – Mostly tech blogs, sci‑fi novels, and biographies of innovators.</li>
+            <li><strong>Travel & Culture</strong> – Exploring new places and learning about different traditions, especially during my time in China.</li>
+            <li><strong>Open Source</strong> – Contributing to small projects on GitHub and helping beginners.</li>
+        </ul>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <div class="contact-info">
+            <p>📧 Email: <a href="mailto:dominionworshipz@gmail.com">dominionworshipz@gmail.com</a></p>
+            <p>📞 Phone: <a href="tel:+8619921156392">+86 199 2115 6392</a></p>
+            <p>🐙 GitHub: <a href="https://github.com/dominionworshipz" target="_blank">github.com/dominionworshipz</a> (placeholder)</p>
+            <p>📍 Location: China (Jiangsu) / Nigeria</p>
+        </div>
+
+        <h3>Send a message</h3>
+        <form action="#" method="post">
+            <label for="name">Your Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Your Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+
+            <input type="submit" value="Send Message">
+        </form>
+        <p><em>Note: This is a static HTML form – no backend is connected yet.</em></p>
+    </section>
+
+    <footer>
+        <p>© 2026 Joseph Dominion Chukwuemerie (统治权) — Full‑Stack Developer. All rights reserved.</p>
+    </footer>
+</div>
+</body>
+</html>
